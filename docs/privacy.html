@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — MotoVox</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #e8ecf2;
+      --muted: #a0a8b8;
+      --accent: #ff6b2c;
+      --border: #262b36;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f7f9;
+        --card: #ffffff;
+        --text: #161922;
+        --muted: #525b6c;
+        --accent: #e05319;
+        --border: #e1e5ec;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      margin: 26px 0 10px;
+      font-size: 1.15rem;
+      color: var(--accent);
+    }
+    p, li {
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: rgba(127, 127, 127, 0.14);
+    }
+    .notice {
+      padding: 12px 14px;
+      border-left: 3px solid var(--accent);
+      background: rgba(255, 107, 44, 0.08);
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — MotoVox</h1>
+    <p class="meta">
+      Aplicativo Android (<code>com.motovox.mobile</code>) · Última atualização: 28 de novembro de 2026
+    </p>
+
+    <div class="notice">
+      <strong>Resumo:</strong> o MotoVox funciona no modelo <em>local-first</em>. Não exigimos cadastro nem login, não operamos servidores próprios na nuvem e não coletamos telemetria de uso. Seus percursos, áudios e veículos ficam armazenados exclusivamente no seu dispositivo.
+    </div>
+
+    <h2>1. Dados e permissões tratados no dispositivo</h2>
+    <p>Para oferecer os recursos de intercomunicador local e registro de percursos, o MotoVox solicita as seguintes permissões no Android, utilizadas apenas localmente:</p>
+    <ul>
+      <li><strong>Localização (GPS):</strong> usada para registrar o trajeto, velocidade, altitude e marcadores durante um percurso ativo (inclusive com a tela bloqueada ou em segundo plano por meio de serviço em primeiro plano) e para exibir alertas de radares offline. Os pontos GPS são gravados apenas no banco local do aparelho.</li>
+      <li><strong>Microfone, Áudio e Bluetooth:</strong> usados para transmitir voz em tempo real na sala local via Wi-Fi/Hotspot (UDP + Opus), gravar takes de voz opcionais vinculados ao percurso, reproduzir áudio no fone/intercomunicador Bluetooth e processar reconhecimento de voz offline quando ativado nos Ajustes.</li>
+      <li><strong>Câmera:</strong> usada para ler o QR Code de convite de uma sala local e para capturar mídia opcional vinculada a percursos ou veículos.</li>
+      <li><strong>Fotos e Vídeos (Galeria):</strong> acessados apenas quando você escolhe mídias do dispositivo para associar a um percurso/viagem ou gerar cards de compartilhamento.</li>
+      <li><strong>Wi-Fi e Estado de Rede:</strong> usados para identificar a sub-rede local ao criar ou entrar em uma sala de conversa, encerrar sessões em caso de troca de rede e carregar recursos de mapa ou pacotes de voz offline solicitados por você. O MotoVox não coleta, armazena nem exibe senhas de Wi-Fi ou de hotspot.</li>
+      <li><strong>Notificações:</strong> usadas para exibir e controlar a sessão ativa (gravação de percurso e conversa) sem precisar desbloquear o telefone.</li>
+    </ul>
+
+    <h2>2. Compartilhamento e exportação de dados</h2>
+    <p>O desenvolvedor do MotoVox não recebe, vende nem compartilha seus dados pessoais com terceiros.</p>
+    <p>Dados só deixam o seu aparelho quando você aciona explicitamente uma ação de exportação ou compartilhamento, como:</p>
+    <ul>
+      <li>Exportar um pacote de percurso (<code>.mvoxtrip</code>) para salvar ou enviar a outra pessoa;</li>
+      <li>Compartilhar um card de imagem ou vídeo do percurso por meio de outros aplicativos instalados no seu celular (como WhatsApp ou Instagram);</li>
+      <li>Conversar em uma sala local via Wi-Fi/Hotspot com outros participantes conectados à mesma rede por QR Code.</li>
+    </ul>
+
+    <h2>3. Armazenamento, retenção e exclusão</h2>
+    <p>Todos os dados criados no MotoVox (percursos, pontos GPS, gravações de áudio, viagens, veículos da Garagem e preferências) permanecem armazenados localmente no seu dispositivo.</p>
+    <p>Você tem controle total para excluir qualquer percurso, viagem, áudio ou veículo diretamente dentro do aplicativo, ou apagar todos os dados desinstalando o MotoVox ou limpando o armazenamento do app nas configurações do Android.</p>
+
+    <h2>4. Público-alvo e privacidade de menores</h2>
+    <p>O MotoVox é destinado a motociclistas adultos (maiores de 18 anos) e não é direcionado a crianças ou adolescentes.</p>
+
+    <h2>5. Alterações nesta política</h2>
+    <p>Esta Política de Privacidade pode ser atualizada caso novas funcionalidades ou serviços sejam adicionados ao aplicativo (por exemplo, recursos futuros de monetização ou integrações). A data no topo da página sempre indicará a versão vigente.</p>
+
+    <h2>6. Contato</h2>
+    <p>Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de dados no MotoVox, entre em contato pelo e-mail: <a href="mailto:alissaan@outlook.com">alissaan@outlook.com</a>.</p>
+
+    <footer>
+      MotoVox — Intercomunicador local e diário de percursos para motociclistas.
+    </footer>
+  </main>
+</body>
+</html>
